@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나의 소개 페이지</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            width: 360px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: #4f86f7;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .tagline {
+            color: #888;
+            font-size: 16px;
+            margin-bottom: 24px;
+        }
+
+        .info {
+            text-align: left;
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 24px;
+        }
+
+        .info p {
+            margin: 8px 0;
+            color: #555;
+            font-size: 15px;
+        }
+
+        .info span {
+            font-weight: bold;
+            color: #333;
+        }
+
+        .hobbies {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+
+        .tag {
+            background: #e8f0fe;
+            color: #4f86f7;
+            border-radius: 20px;
+            padding: 6px 16px;
+            font-size: 14px;
+        }
+
+        .btn {
+            background: #4f86f7;
+            color: white;
+            border: none;
+            border-radius: 12px;
+            padding: 12px 32px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #3a6fd8;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="avatar">😊</div>
+
+        <h1>JGKIM</h1>
+        <p class="tagline">바이브코팅을 배우는 노땅</p>
+
+        <div class="info">
+            <p>📍 위치: <span>창원, 경남, 대한민국</span></p>
+            <p>💼 직업: <span>창조자</span></p>
+            <p>📧 이메일: <span>jg.kim@kopens.com</span></p>
+        </div>
+
+        <div class="hobbies">
+            <span class="tag">💻 코딩공부</span>
+            <span class="tag">📚 요리</span>
+            <span class="tag">🎵 운동</span>
+            <span class="tag">🎮 일</span>
+        </div>
+
+        <a href="mailto:jg.kim@kopens.com" class="btn">연락하기</a>
+    </div>
+</body>
+</html>
